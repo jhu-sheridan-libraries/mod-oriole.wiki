@@ -1,0 +1,22 @@
+To build, use maven
+
+```
+mvn clean package
+```
+
+This will do a fresh build and repackage the whole project. It will also create a docker image `jhulibraries/mod-oriole:{version}`, using the version specified in `pom.xml`. 
+
+To push the docker image to docker hub: 
+
+```
+mvn dockerfile:push
+```
+
+Note that maven will push only the docker image with the same version as specified in pom.xml. 
+
+Or to push any version, using the docker push command: 
+
+```
+docker push jhulibraries/mod-oriole:{version}
+```
+
