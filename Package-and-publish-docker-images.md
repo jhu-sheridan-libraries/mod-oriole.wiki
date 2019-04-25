@@ -9,7 +9,7 @@ This will do a fresh build and repackage the whole project. It will also create 
 To build with the docker command: 
 
 ```
-docker build -t jhulibraries/mod-oriole:{version}
+docker build -t jhulibraries/mod-oriole:{version} .
 ```
 
 ## To push the docker image to docker hub: 
