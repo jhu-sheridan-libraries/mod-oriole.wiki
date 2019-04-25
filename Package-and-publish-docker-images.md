@@ -1,4 +1,4 @@
-To build, use maven
+## To build, use maven
 
 ```
 mvn clean package
@@ -6,7 +6,13 @@ mvn clean package
 
 This will do a fresh build and repackage the whole project. It will also create a docker image `jhulibraries/mod-oriole:{version}`, using the version specified in `pom.xml`. 
 
-To push the docker image to docker hub: 
+To build with the docker command: 
+
+```
+docker build -t jhulibraries/mod-oriole:{version}
+```
+
+## To push the docker image to docker hub: 
 
 ```
 mvn dockerfile:push
