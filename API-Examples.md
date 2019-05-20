@@ -6,7 +6,7 @@ Here are some examples to interact with the Oriole API.
 
 ```{bash}
 curl -D - -w '\n' -X GET \
-  'http://oriole-test.library.jhu.edu:9130/oriole-resources'  \
+  'http://lara-test.library.jhu.edu/oriole/resources'  \
   -H 'x-okapi-tenant: diku'
 ```
 
