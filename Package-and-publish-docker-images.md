@@ -3,6 +3,11 @@
 ```
 mvn clean package
 ```
+To skip tests during build
+
+```
+mvn clean package -DskipTests
+```
 
 This will do a fresh build and repackage the whole project. It will also create a docker image `jhulibraries/mod-oriole:{version}`, using the version specified in `pom.xml`. 
 
