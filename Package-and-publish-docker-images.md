@@ -1,5 +1,9 @@
 ## To build, use maven
 
+!!!!Don't forget to set your JAVA_HOME!!!!
+export JAVA_HOME=$(/usr/libexec/java_home)
+source .bash_profile
+
 ```
 mvn clean package
 ```
